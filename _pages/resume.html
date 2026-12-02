@@ -53,37 +53,38 @@ permalink: /resume/
         <li>React Native</li>
         <li>React</li>
         <li>Next.js</li>
+        <li>Electron</li>
         <li>React Query</li>
         <li>Zustand</li>
       </ul>
       <ul class="skills flex">
-        <li>SQLite (op-sqlite, drizzle)</li>
-        <li>TossPayments</li>
-        <li>Sentry</li>
-      </ul>
-      <ul class="skills flex">
         <li>NestJS</li>
-        <li>Node.js</li>
         <li>TypeORM</li>
         <li>PostgreSQL</li>
-        <li>AWS S3</li>
+        <li>MySQL</li>
+        <li>SQLite</li>
+        <li>Python</li>
+        <li>Rust</li>
+        <li>Datadog</li>
       </ul>
     </div>
   </div>
   <div class="contents about">
     <h3>About</h3>
     <p class="text_margin">
-      <b>결제·정산처럼 정합성이 중요한 도메인을 0→1로 만들고</b>, 클라이언트
+      결제·정산처럼 정합성이 중요한 도메인을 0→1로 만들고, 클라이언트
       아키텍처 설계와 성능 개선으로 서비스의 성장을 뒷받침해 온 프론트엔드
       개발자입니다.
     </p>
     <p class="text_margin">
-      <b>측정으로 병목을 찾고, 트레이드오프와 한계를 문서로 남겨</b> 팀이 같은
+      측정으로 병목을 찾고, 트레이드오프와 한계를 문서로 남겨 팀이 같은
       판단을 이어갈 수 있게 일합니다.
     </p>
     <p class="text_margin">
       다양한 AI 도구를 설계·구현·코드 리뷰 과정에 적극적으로 활용해 개발
-      생산성을 높이고 있습니다.
+      생산성을 높이고 있습니다. 나아가 사내 MCP 서버를 구축해 개발자가 아닌
+      운영팀도 AI로 데이터를 조회하고 반복 업무를 처리할 수 있게 하며, 팀 전체의
+      AI 활용 범위를 넓히고 있습니다.
     </p>
   </div>
   <div class="contents print-page-break">
@@ -93,36 +94,22 @@ permalink: /resume/
     </p>
     <div>
       <h4 class="team_title" id="side_project">스매시</h4>
+      <p>(2025.04 ~ 현재, <b>프론트엔드 파트 리드</b>)</p>
       <p class="team_desc">
-        우리는 테니스 문화가 가지고 있던 문제를 스매시를 통해 해결하고, 테니스를
-        하는 모두가 테니스를 더욱 사랑하고 즐길 수 있도록 간편하고 매력적인
-        테니스문화를 만듭니다. 15억 규모의 Pre A투자를 유치하여, 유저들에게
-        흥미롭고 새로운 서비스를 제공하기 위해 발전하고 있습니다.
+        코트 예약부터 함께 칠 상대를 찾는 매치, 레슨까지 테니스를 치는 데 필요한
+        과정을 한 앱에서 해결하는 테니스 플랫폼입니다. 15억 원 규모의 Pre-A
+        투자를 유치했고, 인앱 결제와 커뮤니티로 서비스를 넓혀가고 있습니다.
       </p>
       <div class="content flex">
-        <div class="project_title">
-          <h5 class="underline">
-            <a href="https://smaxh.com" class="underline">SMAXH</a>
-          </h5>
-          <p class="period">2025.04~</p>
-        </div>
         <div class="project_content">
           <ul class="project">
             <p class="list_title">Works</p>
-            <li>
-              <b>프론트엔드 파트 리드</b> — 코드 리뷰·PR 규칙, QA 프로세스,
-              브랜치 전략을 도입해 프론트엔드 팀의 개발 흐름을 정비
-            </li>
             <li>
               <b>매치 인앱 결제 0→1 구축</b> — 참가자 간 계좌이체로 정산하던
               매치에 인앱 결제를 도입하는 프로젝트의 프론트엔드를 맡아 결제·취소·
               환불·정산·출금(앱 내 지갑) 흐름을 설계·구현.
               <b>월 결제 0건 → 3.6만 건</b>(누적 약 47만 건), 오픈 이후 월
               결제액 3.5배 성장
-            </li>
-            <li>
-              결제 확정 기준을 서버 승인으로 일원화하고, 결제 에러를 원인별로
-              분류해 사용자 안내와 Sentry 관측을 함께 설계. 중복 결제 이슈 해결
             </li>
             <li>
               <b>노쇼보증금</b>의 결제·환불·정산 흐름 구현 — 출시 1년 만에
@@ -133,7 +120,8 @@ permalink: /resume/
               해결하기 위해 메시지 저장을 클라이언트 SQLite로 이전하고,
               서버는 최근 메시지만 보관하는 구조로 전환해
               <b>서버 메시지 보관량 약 98% 감소</b>(누적 약 469만 건 → 약 7.7만
-              건). 측정 기반 최적화(읽기 윈도우 상한, memo 안정화)로
+              건). 전환 후 메시지가 쌓이며 커진 읽기 비용은 단계별 측정으로
+              원인을 찾아 읽기 범위 상한과 memo 안정화로
               <b>DB 읽기 최대 1.2초 → 0.46초 이하, 리스트 블로킹 절반 감소</b>
             </li>
             <li>
@@ -150,6 +138,23 @@ permalink: /resume/
               연락처 동기화에 SHA-256 fingerprint 기반 증분 동기화를 적용해
               변경분만 전송하고, 국제 번호 정규화와 기기 암호화 저장소로 보안 강화
             </li>
+            <li>
+              <b>사내 MCP 서버 Rust 전환</b> — AI 에이전트가 사내 DB와 문서를
+              조회할 수 있게 하는 MCP 서버를 Python에서 Rust로 전환. 블랙박스
+              호환성 테스트로 검증하고, SQL 보안 검증기를 재구현하며 기존
+              검증기의 우회 취약점을 찾아 해소
+            </li>
+            <li>
+              <b>운영 업무 AI 전환</b> — 조회만 가능하던 MCP 서버에 쓰기·대량 작업
+              기능을 새로 추가하고, API 서버를 거치게 해 기존과 같은 권한·비즈니스
+              규칙을 적용. 운영팀이 관리 페이지에서 한 건씩 하던 매치 일괄 생성·상태
+              변경을 Claude로 한 번에 처리하게 해 업무 효율 개선
+            </li>
+            <li>
+              <b>API 서버 Rust 전환 (진행 중)</b> — Django(DRF) 기반 API 서버를
+              Rust로 점진 전환하는 작업에서 일부 도메인을 맡아, 엔드포인트 단위로
+              이전하고 기존 서버와 응답을 비교하는 호환성 테스트로 검증
+            </li>
             <!-- 수치가 있으면 다시 살릴 것
             <li>
               검색 순위 향상과 트래픽 증대을 위한 동적 SEO 구현을 통한 검색 엔진
@@ -161,8 +166,9 @@ permalink: /resume/
             <p class="list_title">Skills</p>
             <li>
               React Native, TypeScript, React Query, Zustand, op-sqlite·drizzle,
-              TossPayments, Sentry, Next
+              TossPayments, Sentry, Next.js
             </li>
+            <li>Rust, Python (사내 MCP·API 서버)</li>
           </ul>
         </div>
       </div>
@@ -235,10 +241,10 @@ permalink: /resume/
           <ul class="project">
             <p class="list_title">Skills</p>
             <li>
-              React, Next, Typescript, React Query, Zustand, Emotion,
+              React, Next.js, TypeScript, React Query, Zustand, Emotion,
               react-hook-form
             </li>
-            <li>NestJS, Typeorm, PostgresQL, AWS S3</li>
+            <li>NestJS, TypeORM, PostgreSQL</li>
           </ul>
         </div>
       </div>
@@ -285,14 +291,19 @@ permalink: /resume/
               <b>Voost</b> — Redux-saga 기반 비동기 업로드로 동영상 업로드 중에도
               다음 단계를 진행할 수 있게 개선
             </li>
+            <li>
+              <b>스마트 컨트랙트 연동</b> — KlayTV·Earntube에서 caver-js·web3.js로
+              Klaytn(EVM 호환) 지갑 연결, NFT 민팅·전송 트랜잭션, 컨트랙트 상태와
+              잔액 조회 구현
+            </li>
           </ul>
           <ul class="project">
             <p class="list_title">Skills</p>
             <li>
-              React, React Native, Typescript, Redux, Zustand, Chrome Extension,
-              Emotion
+              React, React Native, TypeScript, Redux, Zustand, Chrome Extension
             </li>
-            <li>NestJS, NodeJS, Typeorm, PostgreSQL, MongoDB, AWS S3, SQS</li>
+            <li>caver-js, web3.js (Klaytn)</li>
+            <li>NestJS, Node.js, PostgreSQL, MongoDB, AWS SQS</li>
           </ul>
         </div>
       </div>
